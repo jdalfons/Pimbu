@@ -1,0 +1,56 @@
+{
+  "personal_info": {
+    "name": "Lorem IPSUM",
+    "title": "Software Engineer & AI Developer"
+  },
+  "profile": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+  "experience": [
+    {
+      "company": "Empresa Tecnológica Innovadora",
+      "location": "Ciudad, País",
+      "role": "AI Software Engineer",
+      "dates": "Enero 2023 - Presente",
+      "highlights": [
+        "Diseñé e implementé un sistema de agentes automatizados usando Python y LangChain.",
+        "Desarrollé un generador de CVs utilizando plantillas de Typst, reduciendo el tiempo de creación de documentos en un 80%.",
+        "Creé interfaces de usuario interactivas y amigables utilizando Streamlit."
+      ]
+    },
+    {
+      "company": "Agencia de Desarrollo Web",
+      "location": "Ciudad, País",
+      "role": "Backend Developer (Node.js)",
+      "dates": "Junio 2020 - Diciembre 2022",
+      "highlights": [
+        "Arquitectura de microservicios y APIs REST utilizando Node y Express.",
+        "Integración de modelos de LLMs (Mistral) utilizando *Function Calling* para extraer metadatos de documentos no estructurados."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Nacional de Tecnología",
+      "location": "Ciudad, País",
+      "degree": "Grado en Ingeniería en Sistemas de Información",
+      "dates": "2016 - 2020"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Lenguajes",
+      "items": "Python, JavaScript, TypeScript, Typst, SQL."
+    },
+    {
+      "category": "Librerías y Frameworks",
+      "items": "LangChain, Streamlit, FastAPI, Node.js, React."
+    },
+    {
+      "category": "Herramientas",
+      "items": "Git, Docker, AWS, pnpm."
+    },
+    {
+      "category": "Idiomas",
+      "items": "Español (Nativo), Inglés (Avanzado - C1)."
+    }
+  ]
+}

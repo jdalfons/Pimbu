@@ -41,3 +41,7 @@ uv.lock
 .python-version
 .uv/
 
+
+src/renders/pdf/*.pdf
+src/renders/typst/*.typ
+
