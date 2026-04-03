@@ -35,3 +35,9 @@ dist/
 *.joblib
 *.npy
 *.npz
+
+# uv
+uv.lock
+.python-version
+.uv/
+
