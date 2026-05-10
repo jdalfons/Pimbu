@@ -45,3 +45,5 @@ uv.lock
 src/renders/pdf/*.pdf
 src/renders/typst/*.typ
 
+.DS_store
+__marimo__/
